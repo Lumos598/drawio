@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36">
   <diagram name="第 1 页" id="MYHzIFBZrzkUozVnb4OO">
-    <mxGraphModel dx="1228" dy="461" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
+    <mxGraphModel dx="973" dy="319" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -678,7 +678,7 @@
         <mxCell id="IrUW7MwzfZP1TQz8jYVp-3" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;editableCssRules=.*;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBjbGFzcz0iaWNvbiIgdmlld0JveD0iMCAwIDEwMjQgMTAyNCIgdmVyc2lvbj0iMS4xIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+PHBhdGggZD0iTTEyOCAxMjhoMTkydjE5MkgxMjhWMTI4eiBtMCAyNTZoMTkydjI1NkgxMjh2LTI1NnogbTAgMzIwaDE5MnYxOTJIMTI4di0xOTJ6TTcwNCAxMjhoMTkydjE5MmgtMTkyVjEyOHogbTAgNTc2aDE5MnYxOTJoLTE5MnYtMTkyeiBtMC0zMjBoMTkydjI1NmgtMTkydi0yNTZ6IG0tMzIwIDBoMjU2djI1NmgtMjU2di0yNTZ6IG0wLTI1NmgyNTZ2MTkyaC0yNTZWMTI4eiBtMCA1NzZoMjU2djE5MmgtMjU2di0xOTJ6IiBmaWxsPSIjRjE5Qzk5Ii8+PC9zdmc+;fontFamily=Times New Roman;opacity=50;" value="" vertex="1">
           <mxGeometry height="40" width="40" x="87.51" y="331.07" as="geometry" />
         </mxCell>
-        <mxCell id="IrUW7MwzfZP1TQz8jYVp-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#893E05;fillColor=#F2EBED;align=center;verticalAlign=middle;rounded=1;shadow=1;opacity=80;fontSize=8;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;rotation=0;fontFamily=Times New Roman;" value="$$\widetilde{W}_{i,k}^t=W_{i,k}^t/(\|W_{i,k}^t\|_F+\epsilon)$$" vertex="1">
+        <mxCell id="IrUW7MwzfZP1TQz8jYVp-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#893E05;fillColor=#F2EBED;align=center;verticalAlign=middle;rounded=1;shadow=1;opacity=80;fontSize=8;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;rotation=0;fontFamily=Times New Roman;" value="$$\widetilde{W}_{i,k}^t=W_{i,k}^t/\|W_{i,k}^t\|_F$$" vertex="1">
           <mxGeometry height="21" width="100.44" x="61.78" y="411.65999999999997" as="geometry" />
         </mxCell>
         <mxCell id="IrUW7MwzfZP1TQz8jYVp-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=8;" value="Layer-wise SVD" vertex="1">
